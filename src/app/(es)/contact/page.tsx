@@ -58,7 +58,7 @@ export default function ContactPage() {
                 <p className="text-xs font-bold uppercase tracking-[.18em] text-[#69d8cb]">
                   {isSpanish ? "Horario" : "Hours"}
                 </p>
-                <p className="mt-2 text-white/75">9:00–17:00 · {isSpanish ? "todos los días" : "daily"}</p>
+                <p className="mt-2 text-white/75">9:00–18:00 · {isSpanish ? "todos los días" : "daily"}</p>
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-[.18em] text-[#69d8cb]">

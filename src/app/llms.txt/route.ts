@@ -15,7 +15,7 @@ export function GET() {
 
   const body = `# Cenotes Kin-Ha
 
-> Adventure park on the Ruta de los Cenotes in Puerto Morelos, Quintana Roo, Mexico. Two cenotes (Kin-Ha, a cavern; Blanca Flor, open-air), 3 zip lines, ATVs and horseback riding, with hotel pickup between Playacar, Playa del Carmen, Puerto Morelos, Cancún and Isla Blanca. Open daily 9:00am to 5:00pm.
+> Adventure park on the Ruta de los Cenotes in Puerto Morelos, Quintana Roo, Mexico. Two cenotes (Kin-Ha, a cavern; Blanca Flor, open-air), 3 zip lines, ATVs and horseback riding, with hotel pickup between Playacar, Playa del Carmen, Puerto Morelos, Cancún and Isla Blanca. Open daily 9:00am to 6:00pm.
 
 Tours with pickup can be booked up to 8 hours before pickup; guests arriving on their own can come between 9:30am and 3:00pm. Children from age 5. No sunscreen of any kind is allowed in the cenotes. Prices below come from the official site; live availability is in the booking calendar.
 

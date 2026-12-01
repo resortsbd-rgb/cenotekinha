@@ -206,13 +206,13 @@ export const TOUR_CONTENT: Record<TourId, TourContent> = {
     faqs: {
       es: [
         { q: "¿Puedo llegar sin reservar?", a: "Sí, el parque recibe visitantes que llegan directo todos los días, entre las 9:30 am y las 3:00 pm. Al reservar en línea aseguras tu lugar." },
-        { q: "¿Hasta qué hora puedo reservar para el mismo día?", a: "Las reservas con llegada directa cierran una hora antes del cierre del parque, que es a las 5:00 pm." },
+        { q: "¿Hasta qué hora puedo reservar para el mismo día?", a: "Las reservas con llegada directa cierran una hora antes del cierre del parque, que es a las 6:00 pm." },
         { q: "¿Los lockers piden depósito?", a: "No. Los lockers no requieren depósito." },
         { q: "¿Y si no tengo auto?", a: "Elige el Tour ecológico, que incluye los mismos dos cenotes, transporte desde tu hotel y comida." },
       ],
       en: [
         { q: "Can I show up without a reservation?", a: "Yes, the park welcomes walk-ins every day between 9:30am and 3:00pm. Booking online secures your spot." },
-        { q: "How late can I book for the same day?", a: "Direct-arrival bookings close one hour before the park closes at 5:00pm." },
+        { q: "How late can I book for the same day?", a: "Direct-arrival bookings close one hour before the park closes at 6:00pm." },
         { q: "Do the lockers require a deposit?", a: "No. Lockers have no deposit." },
         { q: "What if I don't have a car?", a: "Choose the Eco Tour, which includes the same two cenotes plus hotel pickup and lunch." },
       ],

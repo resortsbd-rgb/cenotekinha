@@ -118,12 +118,12 @@ const PAGE_COPY = {
     es: {
       title: "Contacto y Cómo Llegar | Cenotes Kin-Ha, Puerto Morelos",
       description:
-        "WhatsApp, correo, horario y ubicación de Cenotes Kin-Ha en la Ruta de los Cenotes de Puerto Morelos. Abierto todos los días de 9:00 a 17:00.",
+        "WhatsApp, correo, horario y ubicación de Cenotes Kin-Ha en la Ruta de los Cenotes de Puerto Morelos. Abierto todos los días de 9:00 a 18:00.",
     },
     en: {
       title: "Contact & Directions | Kin-Ha Cenotes Near Cancún",
       description:
-        "WhatsApp, email, hours and directions to Kin-Ha Cenotes on the Ruta de los Cenotes in Puerto Morelos. Open daily from 9:00am to 5:00pm.",
+        "WhatsApp, email, hours and directions to Kin-Ha Cenotes on the Ruta de los Cenotes in Puerto Morelos. Open daily from 9:00am to 6:00pm.",
     },
   },
   pickup: {

@@ -287,7 +287,7 @@ export default function BookingPage() {
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:ring-2 focus:ring-teal-400 focus:border-teal-400 outline-none transition"
                 />
                 <p className="text-xs text-slate-400 mt-1">
-                  {isEs ? "Abierto todos los días 9am–5pm" : "Open every day 9am–5pm"}
+                  {isEs ? "Abierto todos los días 9am–6pm" : "Open every day 9am–6pm"}
                 </p>
               </div>
 

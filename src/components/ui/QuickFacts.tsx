@@ -19,7 +19,7 @@ const COPY = {
     answer: `Cenotes Kin-Ha es un parque de aventura en la Ruta de los Cenotes de Puerto Morelos, cerca de Cancún. En un mismo día nadas en dos cenotes distintos: Kin-Ha, una caverna con luz natural, y Blanca Flor, abierto al cielo. Puedes sumar ATV, tirolesas y paseo a caballo. Los tours cuestan de $${MIN_MXN} a $${MAX_MXN} MXN por persona.`,
     facts: [
       ["Ubicación", "Ruta de los Cenotes, Puerto Morelos, Quintana Roo"],
-      ["Horario", "Todos los días, de 9:00 am a 5:00 pm"],
+      ["Horario", "Todos los días, de 9:00 am a 6:00 pm"],
       ["Recogida", "Hoteles desde Playacar hasta Puerto Morelos, Cancún e Isla Blanca"],
       ["Último momento", "Con transporte, reserva hasta 8 horas antes"],
     ],
@@ -32,7 +32,7 @@ const COPY = {
     answer: `Kin-Ha Cenotes is an adventure park on the Ruta de los Cenotes in Puerto Morelos, near Cancún. In one day you swim in two very different cenotes: Kin-Ha, a cavern lit by natural light, and open-air Blanca Flor. You can add ATVs, zip lines and horseback riding. Tours cost from $${MIN_USD} to $${MAX_USD} USD per person.`,
     facts: [
       ["Location", "Ruta de los Cenotes, Puerto Morelos, Quintana Roo"],
-      ["Hours", "Every day, 9:00am to 5:00pm"],
+      ["Hours", "Every day, 9:00am to 6:00pm"],
       ["Pickup", "Hotels from Playacar to Puerto Morelos, Cancún and Isla Blanca"],
       ["Last minute", "With pickup, book as late as 8 hours before"],
     ],
