@@ -51,7 +51,7 @@ const PAGE_COPY = {
     en: {
       title: "Cenotes Near Cancún: ATV, Zip Line & Horse Tours | Kin-Ha",
       description:
-        "Swim in Kin-Ha and Blanca Flor cenotes on the Ruta de los Cenotes near Cancún. ATV, zip lines, horseback riding and hotel pickup. Free cancellation up to 24h.",
+        "Swim in Kin-Ha and Blanca Flor cenotes on the Ruta de los Cenotes near Cancún. ATV, zip lines, horseback riding and hotel pickup.",
     },
   },
   experiences: {
@@ -130,12 +130,12 @@ const PAGE_COPY = {
     es: {
       title: "Tours de cenotes con recogida en tu hotel | Kin-Ha",
       description:
-        "Recogida en hoteles desde Playacar hasta Puerto Morelos, Cancún e Isla Blanca. Reserva hasta 8 horas antes. Cancelación gratis hasta 24 h.",
+        "Recogida en hoteles desde Playacar hasta Puerto Morelos, Cancún e Isla Blanca. Reserva hasta 8 horas antes.",
     },
     en: {
       title: "Cenote Tours with Hotel Pickup: Cancún & Playa | Kin-Ha",
       description:
-        "Hotel pickup from Playacar to Puerto Morelos, Cancún and Isla Blanca. Book as late as 8 hours before pickup. Free cancellation up to 24 hours.",
+        "Hotel pickup from Playacar to Puerto Morelos, Cancún and Isla Blanca. Book as late as 8 hours before pickup.",
     },
   },
   tequila: {

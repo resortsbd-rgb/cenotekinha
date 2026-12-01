@@ -29,14 +29,14 @@ const INCLUDED_IN_ALL = {
     "Cenote Kin-Ha y Cenote Blanca Flor",
     "Traslado de un cenote a otro",
     "Chaleco salvavidas",
-    "Degustación de tequila",
+    "Degustación de tequilas artesanales y crema de tequila",
     "Lockers, baños y regaderas",
   ],
   en: [
     "Kin-Ha & Blanca Flor cenotes",
     "Ride between the two cenotes",
     "Life jacket",
-    "Tequila tasting",
+    "Artisanal tequila and tequila cream tasting",
     "Lockers, restrooms & showers",
   ],
 };
@@ -219,8 +219,8 @@ export default function ToursSection({ asPageTitle = false }: { asPageTitle?: bo
                     <p className="mb-6 border-l-2 border-[#d7b56d] pl-4 text-sm text-white/70">
                       {onlineBooking
                         ? locale === "es"
-                          ? "Reserva en línea · cancelación gratis hasta 24 h antes."
-                          : "Book online · free cancellation up to 24 hours before."
+                          ? "Reserva en línea con pago seguro, o escríbenos por WhatsApp."
+                          : "Book online with secure payment, or message us on WhatsApp."
                         : locale === "es"
                           ? "Reserva por WhatsApp: te confirmamos fecha y hora de recogida."
                           : "Book on WhatsApp: we confirm your date and pickup time."}

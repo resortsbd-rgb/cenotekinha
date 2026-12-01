@@ -45,14 +45,14 @@ export const translations = {
     faq: {
       title: 'Preguntas Frecuentes',
       items: [
-        { q: '¿Qué incluyen todas las experiencias?', a: 'Cenote Kin-Ha y Cenote Blanca Flor, traslado de un cenote a otro, chaleco salvavidas, degustación de tequila y lockers, baños y regaderas para tu comodidad.' },
+        { q: '¿Qué incluyen todas las experiencias?', a: 'Cenote Kin-Ha y Cenote Blanca Flor, traslado de un cenote a otro, chaleco salvavidas, degustación de tequilas artesanales y crema de tequila y lockers, baños y regaderas para tu comodidad.' },
         { q: '¿Puedo llevar niños?', a: 'Sí, niños desde 5 años pueden participar con chaleco salvavidas.' },
         { q: '¿Hay que saber nadar?', a: 'No es obligatorio, proporcionamos chalecos salvavidas para todos.' },
         { q: '¿Puedo usar bloqueador solar?', a: 'No. Para proteger el agua de los cenotes no se permite ningún bloqueador, incluso si es biodegradable. Dúchate antes de entrar.' },
         { q: '¿Incluyen transportación?', a: 'Sí, hay transporte desde Cancún, Puerto Morelos y Playa del Carmen. Lo incluyen el Tour ecológico (cenotes, transporte y comida por $800 MXN), el tour de ATV, el paseo a caballo y la Aventura completa. Si vienes en tu auto, la entrada a los dos cenotes es de $600 MXN con estacionamiento gratis. Ya en el parque, te llevamos de un cenote a otro.' },
         { q: '¿Dónde están ubicados?', a: 'En la Ruta de los Cenotes de Puerto Morelos, Quintana Roo. Busca «Cenotes Kin-Ha» en Google Maps para llegar.' },
         { q: '¿Qué es la Ruta de los Cenotes?', a: 'Es el camino que entra a la selva desde Puerto Morelos, entre Cancún y Playa del Carmen, con decenas de cenotes abiertos, semiabiertos y de caverna. Cenotes Kin-Ha está sobre esa ruta: aquí visitas la caverna del Cenote Kin-Ha y el Cenote Blanca Flor, abierto al cielo.' },
-        { q: '¿Tienen paseo a caballo?', a: 'Sí, de dos formas. En el tour de ATV puedes cambiar el ATV por una cabalgata guiada de 45 minutos por la selva, al mismo precio: $1,100 MXN por persona con 3 tirolesas, los dos cenotes, transporte desde tu hotel, comida y degustación de tequila (hasta 6 personas por salida). Si vienes en tu auto a los cenotes, puedes agregar el paseo a caballo al pagar por $300 MXN más por persona. La Aventura completa incluye ATV y caballo.' },
+        { q: '¿Tienen paseo a caballo?', a: 'Sí, de dos formas. En el tour de ATV puedes cambiar el ATV por una cabalgata guiada de 45 minutos por la selva, al mismo precio: $1,100 MXN por persona con 3 tirolesas, los dos cenotes, transporte desde tu hotel, comida y degustación de tequilas artesanales y crema de tequila (hasta 6 personas por salida). Si vienes en tu auto a los cenotes, puedes agregar el paseo a caballo al pagar por $300 MXN más por persona. La Aventura completa incluye ATV y caballo.' },
         { q: '¿Cuál es el horario?', a: 'Abrimos de 9am a 5pm todos los días del año.' },
         { q: '¿Cómo reservo?', a: 'Elige tu tour y da clic en Reservar: eliges fecha y personas en el calendario y pagas en línea con confirmación inmediata. Los tours marcados con WhatsApp se reservan por mensaje.' },
         { q: '¿Puedo cancelar?', a: 'Sí. Cancelación gratis hasta 24 horas antes de tu tour. Con menos de 24 horas no hay reembolso.' },
@@ -148,14 +148,14 @@ export const translations = {
     faq: {
       title: 'Frequently Asked Questions',
       items: [
-        { q: 'What is included in every experience?', a: 'Kin-Ha Cenote and Blanca Flor Cenote, the ride between both cenotes, a life jacket, a tequila tasting, and lockers, restrooms and showers for your comfort.' },
+        { q: 'What is included in every experience?', a: 'Kin-Ha Cenote and Blanca Flor Cenote, the ride between both cenotes, a life jacket, an artisanal tequila and tequila cream tasting, and lockers, restrooms and showers for your comfort.' },
         { q: 'Can I bring children?', a: 'Yes, children from age 5 can participate with life jackets.' },
         { q: 'Do I need to know how to swim?', a: 'Not required, we provide life jackets for everyone.' },
         { q: 'Can I use sunscreen?', a: 'No. To protect the cenote water, no sunscreen is permitted, including biodegradable products. Please shower before entering.' },
         { q: 'Is transportation included?', a: 'Yes, pickup is available from Cancún, Puerto Morelos and Playa del Carmen. It is included on the Eco Tour (cenotes, pickup and lunch for $45 USD), the ATV tour, the horseback ride and the Full Adventure. If you drive, admission to both cenotes is $33 USD with free parking. At the park, we take you from one cenote to the other.' },
         { q: 'Where are you located?', a: 'On the Cenote Route (Ruta de los Cenotes) in Puerto Morelos, Quintana Roo. Search “Cenotes Kin-Ha” in Google Maps for directions.' },
         { q: 'What is the Ruta de los Cenotes (Cenote Route)?', a: 'It is the road that runs into the jungle from Puerto Morelos, between Cancún and Playa del Carmen, lined with dozens of open, semi-open and cave cenotes. Kin-Ha Cenotes is on this route: here you visit the Kin-Ha cave cenote and the open-air Blanca Flor cenote.' },
-        { q: 'Do you offer horseback riding?', a: 'Yes, in two ways. On the ATV tour you can swap the ATV for a 45-minute guided horseback ride through the jungle at the same price: $60 USD per person with 3 zip lines, both cenotes, hotel pickup, lunch and a tequila tasting (up to 6 people per departure). If you drive to the cenotes, you can add the horseback ride at checkout for $17 USD more per person. The Full Adventure includes both the ATV and the horseback ride.' },
+        { q: 'Do you offer horseback riding?', a: 'Yes, in two ways. On the ATV tour you can swap the ATV for a 45-minute guided horseback ride through the jungle at the same price: $60 USD per person with 3 zip lines, both cenotes, hotel pickup, lunch and an artisanal tequila and tequila cream tasting (up to 6 people per departure). If you drive to the cenotes, you can add the horseback ride at checkout for $17 USD more per person. The Full Adventure includes both the ATV and the horseback ride.' },
         { q: 'What are your hours?', a: 'We are open 9am to 5pm every day of the year.' },
         { q: 'How do I book?', a: 'Pick your tour and click Book online: choose your date and group size in the calendar and pay securely with instant confirmation. Tours marked WhatsApp are booked by message.' },
         { q: 'Can I cancel?', a: 'Yes. Free cancellation up to 24 hours before your tour. Cancellations within 24 hours are non-refundable.' },

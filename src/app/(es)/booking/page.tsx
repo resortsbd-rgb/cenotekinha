@@ -79,7 +79,7 @@ export default function BookingPage() {
   const TRUST_BADGES = [
     { icon: "💧", text: isEs ? "2 cenotes naturales" : "2 natural cenotes" },
     { icon: "⚡", text: isEs ? "3 tirolesas" : "3 zip lines" },
-    { icon: "✅", text: isEs ? "Cancelación gratis 24 h" : "Free cancellation 24h" },
+    { icon: "✅", text: isEs ? "Concierge por WhatsApp" : "WhatsApp concierge" },
     { icon: "📍", text: "Puerto Morelos, Riviera Maya" },
   ];
 

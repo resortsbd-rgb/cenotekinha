@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import BokunButton from "@/components/booking/BokunButton";
 import JsonLd from "@/components/seo/JsonLd";
+import ConciergeButton from "@/components/ui/ConciergeButton";
 import HeroCarousel from "@/components/ui/HeroCarousel";
 import { TOUR_SLIDES, TOUR_STORY } from "@/lib/heroSlides";
 import { getBokunProductId } from "@/lib/bokun";
@@ -28,11 +29,15 @@ const LABELS = {
     lastMinute: "Último momento",
     lastMinuteValue: "Reserva hasta 8 horas antes de la recogida",
     pickupLink: "Ver zonas de recogida",
-    cancellation: "Cancelación",
-    free: "Gratis hasta 24 horas antes",
     bookOnline: "Ver fechas y reservar",
     bookWhatsapp: "Reservar por WhatsApp",
     allTours: "Comparar todos los tours",
+    expTitle: "Una experiencia que muchos viven una sola vez en la vida",
+    expText: "Nadar en una cueva con luz natural, lanzarte a un cenote abierto al cielo y probar tequilas artesanales y crema de tequila: así se vive un día en Kin-Ha.",
+    expDuration: "Duración aproximada",
+    expBeginner: "Apto para principiantes: no necesitas experiencia",
+    expSmall: "Grupos pequeños para vivirlo de cerca",
+    conciergeText: "¿Dudas antes de reservar? Escríbenos por WhatsApp y un concierge te responde lo antes posible.",
     activities: "Qué harás",
     orderNote: "El orden de las actividades puede cambiar según la operación del día.",
     includes: "Qué incluye",
@@ -66,11 +71,15 @@ const LABELS = {
     lastMinute: "Last minute",
     lastMinuteValue: "Book as late as 8 hours before pickup",
     pickupLink: "See pickup areas",
-    cancellation: "Cancellation",
-    free: "Free up to 24 hours before",
     bookOnline: "See dates & book",
     bookWhatsapp: "Book on WhatsApp",
     allTours: "Compare all tours",
+    expTitle: "An experience many will live only once in a lifetime",
+    expText: "Swim in a cave lit by natural light, leap into an open-air cenote and taste artisanal tequilas and tequila cream: that is a day at Kin-Ha.",
+    expDuration: "Approximate duration",
+    expBeginner: "Beginner-friendly: no experience needed",
+    expSmall: "Small groups so you live it up close",
+    conciergeText: "Questions before you book? Message us on WhatsApp and a concierge will reply as soon as possible.",
     activities: "What you'll do",
     orderNote: "The order of activities may change depending on the day's operation.",
     includes: "What's included",
@@ -139,7 +148,6 @@ export default function TourDetailPage({ tourId, locale }: { tourId: TourId; loc
     [t.transport, tour.transport === "own" ? t.own : t.pickup],
     [t.booking, online ? t.online : t.whatsapp],
     ...(tour.transport === "own" ? [] : ([[t.lastMinute, t.lastMinuteValue]] as [string, string][])),
-    [t.cancellation, t.free],
   ];
 
   return (
@@ -153,7 +161,7 @@ export default function TourDetailPage({ tourId, locale }: { tourId: TourId; loc
         title={name}
         actions={
           <p className="hidden text-lg text-white/95 [text-shadow:0_1px_10px_rgba(0,0,0,.7)] sm:block">
-            {t.from} <strong className="font-semibold text-white">{price}</strong> {t.person} · {t.free}
+            {t.from} <strong className="font-semibold text-white">{price}</strong> {t.person}
           </p>
         }
       />
@@ -183,6 +191,27 @@ export default function TourDetailPage({ tourId, locale }: { tourId: TourId; loc
                 </div>
               ))}
             </dl>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#f6f1e7] px-5 py-14 sm:px-8 lg:py-20">
+        <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.15fr_.85fr] lg:gap-16">
+          <div>
+            <h2 className="text-balance font-serif text-3xl font-medium leading-tight tracking-[-0.02em] lg:text-4xl">{t.expTitle}</h2>
+            <p className="mt-4 text-lg leading-relaxed text-[#10231e]/80">{t.expText}</p>
+          </div>
+          <div>
+            <ul className="space-y-2.5">
+              {[`${t.expDuration}: ${tour.duration}`, t.expBeginner, t.expSmall].map((item) => (
+                <li key={item} className="flex gap-3 leading-relaxed text-[#10231e]/80">
+                  <span aria-hidden="true" className="font-bold text-[#0b7760]">✓</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 text-sm text-[#10231e]/70">{t.conciergeText}</p>
+            <ConciergeButton locale={locale} tourName={name} source="tour_page_concierge" className="mt-3" />
           </div>
         </div>
       </section>
@@ -310,6 +339,7 @@ export default function TourDetailPage({ tourId, locale }: { tourId: TourId; loc
           <span className="block text-[#10231e]/65">{t.from}</span>
           <strong className="text-base">{price}</strong>
         </p>
+        <ConciergeButton locale={locale} tourName={name} source="tour_page_sticky_concierge" variant="compact" className="hidden sm:inline-flex" />
         <div className="min-w-0 flex-1 lg:w-64 lg:flex-none">
           <BokunButton
             tourId={tour.id}
