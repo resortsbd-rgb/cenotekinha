@@ -7,6 +7,9 @@
 
 export const BOKUN_CHANNEL_UUID = "4825db78-8910-4c60-9122-f2dd8eebcc44";
 
+export const BOKUN_LOADER_SRC =
+  `https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=${BOKUN_CHANNEL_UUID}`;
+
 // WhatsApp para tours sin calendario en línea. Sin '+' ni espacios.
 export const WHATSAPP_FALLBACK = "529982053527";
 
