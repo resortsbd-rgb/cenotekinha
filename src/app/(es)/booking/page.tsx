@@ -4,7 +4,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { TOURS, MAIN_TOURS_FILTER } from "@/lib/stripe";
 import BokunButton from "@/components/booking/BokunButton";
 import PromoLine from "@/components/ui/PromoLine";
-import { getBokunProductId } from "@/lib/bokun";
+import { ALSO_WHATSAPP, getBokunProductId } from "@/lib/bokun";
 import { trackWhatsAppClick } from "@/lib/analytics";
 import { TOUR_DETAILS, type TourId } from "@/lib/tourContent";
 
@@ -349,6 +349,18 @@ export default function BookingPage() {
                   ? "🔒 Elige fecha y personas en el calendario · pago seguro · confirmación inmediata"
                   : "🔒 Pick your date and group size in the calendar · secure payment · instant confirmation"}
               </p>
+              {ALSO_WHATSAPP.has(selectedId) && (
+                <a
+                  href={waUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick("booking_page", tourName)}
+                  className="mt-3 flex items-center justify-center gap-3 w-full py-4 rounded-2xl bg-green-500 text-white text-lg font-bold shadow-lg hover:bg-green-400"
+                >
+                  {WA_ICON}
+                  <span>{isEs ? "Reservar por WhatsApp" : "Book via WhatsApp"}</span>
+                </a>
+              )}
             </>
           )}
 

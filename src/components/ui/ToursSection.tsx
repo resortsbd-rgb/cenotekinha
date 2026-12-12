@@ -9,7 +9,7 @@ import { TOURS, MAIN_TOURS_FILTER } from "@/lib/stripe";
 import { trackTourView, trackWhatsAppClick } from "@/lib/analytics";
 import BokunButton from "@/components/booking/BokunButton";
 import PromoLine from "@/components/ui/PromoLine";
-import { getBokunProductId } from "@/lib/bokun";
+import { ALSO_WHATSAPP, getBokunProductId } from "@/lib/bokun";
 import { tourPath } from "@/lib/routes";
 
 const WHATSAPP = "529982053527";
@@ -234,6 +234,17 @@ export default function ToursSection({ asPageTitle = false }: { asPageTitle?: bo
                         source="tour_card"
                         className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#c9792e] px-6 py-3 font-bold text-white transition hover:bg-[#d99a4e]"
                       />
+                      {onlineBooking && ALSO_WHATSAPP.has(tour.id) && (
+                        <a
+                          href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => trackWhatsAppClick("tour_card", name)}
+                          className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#69d8cb] px-6 py-3 font-semibold text-[#69d8cb] transition hover:bg-white/10"
+                        >
+                          {locale === "es" ? "Reservar por WhatsApp" : "Book on WhatsApp"}
+                        </a>
+                      )}
                       <Link
                         href={tourPath(tour.id, locale)}
                         className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/30 px-6 py-3 font-semibold text-white transition hover:border-white hover:bg-white/10"

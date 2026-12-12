@@ -145,8 +145,8 @@ export const TOUR_CONTENT: Record<TourId, TourContent> = {
       en: "Two cenotes with hotel pickup, Mexican lunch and tequila tasting, with no ATV or zip lines. Great for families. From {price} per person.",
     },
     answer: {
-      es: "El Tour ecológico de Cenotes Kin-Ha es la forma más tranquila de conocer los cenotes: te recogemos en tu hotel, nadas en el Cenote Kin-Ha y en el Cenote Blanca Flor y disfrutas una comida mexicana con degustación de tequila. Cuesta desde {price} por persona, dura de 4 a 5 horas y no incluye ATV ni tirolesas. Se reserva por WhatsApp.",
-      en: "Kin-Ha's Eco Tour is the most relaxed way to see the cenotes: we pick you up at your hotel, you swim in Kin-Ha and Blanca Flor cenotes and enjoy a Mexican lunch with a tequila tasting. It costs from {price} per person, lasts 4 to 5 hours and does not include ATVs or zip lines. It's booked on WhatsApp.",
+      es: "El Tour ecológico de Cenotes Kin-Ha es la forma más tranquila de conocer los cenotes: te recogemos en tu hotel, nadas en el Cenote Kin-Ha y en el Cenote Blanca Flor y disfrutas una comida mexicana con degustación de tequila. Cuesta desde {price} por persona, dura de 4 a 5 horas y no incluye ATV ni tirolesas. Se reserva en línea o por WhatsApp.",
+      en: "Kin-Ha's Eco Tour is the most relaxed way to see the cenotes: we pick you up at your hotel, you swim in Kin-Ha and Blanca Flor cenotes and enjoy a Mexican lunch with a tequila tasting. It costs from {price} per person, lasts 4 to 5 hours and does not include ATVs or zip lines. You can book it online or on WhatsApp.",
     },
     activities: {
       es: ["Transporte desde tu hotel", "Nado libre en el Cenote Kin-Ha (caverna), unos 30 minutos", "Nado libre en el Cenote Blanca Flor (abierto), unos 30 minutos", "Comida mexicana y degustación de tequila"],
@@ -164,12 +164,12 @@ export const TOUR_CONTENT: Record<TourId, TourContent> = {
     faqs: {
       es: [
         { q: "¿En qué se diferencia del tour de ATV?", a: "Incluye los mismos dos cenotes, transporte y comida, pero sin ATV ni tirolesas." },
-        { q: "¿Cómo se reserva?", a: "Por WhatsApp: te confirmamos fecha y hora de recogida." },
+        { q: "¿Cómo se reserva?", a: "En línea, con calendario y pago seguro, o por WhatsApp. Te confirmamos la hora y el punto de recogida." },
         { q: "¿Hay que saber nadar?", a: "No es obligatorio. Hay chalecos salvavidas disponibles para todos." },
       ],
       en: [
         { q: "How is it different from the ATV tour?", a: "It includes the same two cenotes, pickup and lunch, but no ATV or zip lines." },
-        { q: "How do I book it?", a: "On WhatsApp: we confirm your date and pickup time." },
+        { q: "How do I book it?", a: "Online, with a live calendar and secure payment, or on WhatsApp. We confirm your pickup time and meeting point." },
         { q: "Do I need to know how to swim?", a: "It isn't required. Life jackets are available for everyone." },
       ],
     },

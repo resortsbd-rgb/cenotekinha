@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import BokunButton from "@/components/booking/BokunButton";
+import WhatsAppButton from "@/components/booking/WhatsAppButton";
 import JsonLd from "@/components/seo/JsonLd";
 import HeroCarousel from "@/components/ui/HeroCarousel";
 import { TOUR_SLIDES, TOUR_STORY } from "@/lib/heroSlides";
-import { getBokunProductId } from "@/lib/bokun";
+import { ALSO_WHATSAPP, getBokunProductId } from "@/lib/bokun";
 import { STATIC_ROUTES, localizedHref, tourPath } from "@/lib/routes";
 import { TOURS, MAIN_TOURS_FILTER } from "@/lib/stripe";
 import { breadcrumbJsonLd, faqJsonLd, GOOGLE_MAPS_URL, tourJsonLd } from "@/lib/structuredData";
@@ -320,6 +321,14 @@ export default function TourDetailPage({ tourId, locale }: { tourId: TourId; loc
             className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-[#c9792e] px-4 py-2 text-center text-sm font-bold text-white"
           />
         </div>
+        {online && ALSO_WHATSAPP.has(tour.id) && (
+          <WhatsAppButton
+            message={t.message(name)}
+            tourName={name}
+            source="tour_page_sticky"
+            className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full border border-green-600 px-4 py-2 text-sm font-bold text-green-700"
+          />
+        )}
       </div>
     </div>
   );

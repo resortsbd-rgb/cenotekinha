@@ -29,7 +29,7 @@ export const BOKUN_PRODUCT_BY_TOUR: Record<string, number | null> = {
   "experiencia-completa": 1226446,  // Aventura Completa = Combo completo
   "atv-cenotes": 1321345,           // ATV + dos cenotes + comida + pickup (activado por Luis 11-oct-2026)
   "ecuestre-cenotes": 1321346,      // Caballo + tirolesas + dos cenotes (variante del ATV, mismo precio)
-  "tour-ecologico": null,           // Cenotes + transporte + comida → WhatsApp (sin producto en Bókun)
+  "tour-ecologico": 1371189,        // Cenotes + transporte + comida (en línea y también por WhatsApp)
 };
 
 export function getBokunProductId(tourId: string): number | null {
@@ -43,3 +43,6 @@ export function bokunExperienceSrc(productId: number, locale: "es" | "en" = "es"
   const currency = locale === "en" ? "USD" : "MXN";
   return `https://widgets.bokun.io/online-sales/${BOKUN_CHANNEL_UUID}/experience-calendar/${productId}?partialView=1&lang=${lang}&currency=${currency}`;
 }
+
+// Tours que se reservan en línea y que además conservan el botón de WhatsApp.
+export const ALSO_WHATSAPP = new Set<string>(["tour-ecologico"]);
