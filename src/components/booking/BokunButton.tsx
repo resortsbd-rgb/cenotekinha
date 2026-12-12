@@ -74,6 +74,8 @@ export default function BokunButton({
   const productId = getBokunProductId(tourId);
   const [status, setStatus] = useState<"idle" | "loading" | "failed">("idle");
   const watcher = useRef<number | null>(null);
+  // Sube cada vez que el cliente cierra el calendario, para crear un botón nuevo.
+  const [round, setRound] = useState(0);
   const name = tourName ?? tourId;
 
   useEffect(() => {
@@ -119,12 +121,18 @@ export default function BokunButton({
     setStatus("loading");
     stopWatching();
     const started = Date.now();
+    let opened = false;
     watcher.current = window.setInterval(() => {
-      if (bokunModalIsOpen()) {
-        stopWatching();
+      const open = bokunModalIsOpen();
+      if (!opened && open) {
+        opened = true;
         setStatus("idle");
         trackCalendarOpen(tourId, name, Date.now() - started);
-      } else if (Date.now() - started > CALENDAR_TIMEOUT_MS) {
+      } else if (opened && !open) {
+        // Bókun no vuelve a abrir desde un botón ya usado: se reemplaza.
+        stopWatching();
+        setRound((n) => n + 1);
+      } else if (!opened && Date.now() - started > CALENDAR_TIMEOUT_MS) {
         stopWatching();
         setStatus("failed");
         trackCalendarError(tourId, name);
@@ -135,10 +143,10 @@ export default function BokunButton({
   // Producto activo → botón que Bokun convierte en modal de calendario + pago.
   return (
     <>
-      {/* key: al cambiar de idioma React crea un botón NUEVO. Bókun deja de abrir el
-          calendario si se le cambia el data-src a un botón que ya enganchó. */}
+      {/* key: al cambiar de idioma o cerrar el calendario React crea un botón NUEVO.
+          Bókun deja de abrirlo desde un botón ya usado o con otro data-src. */}
       <button
-        key={`${productId}-${locale}`}
+        key={`${productId}-${locale}-${round}`}
         type="button"
         className={`bokunButton ${className}`}
         data-src={bokunExperienceSrc(productId, locale)}
