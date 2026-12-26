@@ -52,7 +52,7 @@ export const TOURS: Tour[] = [
   },
   {
     id: 'tour-ecologico',
-    fromMXN: 800,   // cenotes + transporte + comida (sin ATV ni tirolesas) — confirmado por Luis
+    fromMXN: 900,   // cenotes + transporte + comida (sin ATV ni tirolesas) — confirmado por Luis
     fromUSD: 45,
     nameEs: 'Tour ecológico: cenotes con transporte y comida',
     nameEn: 'Eco Tour: Cenotes with Pickup & Lunch',
